@@ -1,1 +1,0 @@
-[MVP](https://github.com/sswoodruff89/FullStack_Project/wiki/MVP)

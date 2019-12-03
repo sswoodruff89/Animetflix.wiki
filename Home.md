@@ -1,2 +1,5 @@
 Welcome to the FullStack_Project wiki!
+
 [Schema](https://github.com/sswoodruff89/FullStack_Project/wiki/Schema)
+
+[MVP](https://github.com/sswoodruff89/FullStack_Project/wiki/MVP)

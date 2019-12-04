@@ -17,6 +17,8 @@
 |title   | string        |null: false, index: true |
 |year   | date  |null: false, index: true         |
 |description   | string        |null: false |
+|rating   | float        |null: false |
+|runtime   | integer        |null: false |
 |timestamps (created_at/updated_at)   | datetime        | |
 -------------------------------------------------------------
 

@@ -17,7 +17,9 @@
 |title   | string        |null: false, index: true |
 |year   | date  |null: false, index: true         |
 |description   | string        |null: false |
-|rating   | float        |null: false |
+|img_url   | string  |null: false         |
+|video_url   | string  |null: false         |
+|rating   | string        |null: false |
 |runtime   | integer        |null: false |
 |timestamps (created_at/updated_at)   | datetime        | |
 -------------------------------------------------------------
@@ -54,6 +56,17 @@
 *user_id references user
 
 ### Watchlist Table
+| Columns   |   Data Type   |   Notes                               |
+|:---------:|:-------------:|:--------------------------------------|
+|id         | bigInt        |primary key                            |
+|profile_id   | integer        |null: false, index: true |
+|movie_id  | integer        |null: false, index: true |
+|timestamps (created_at/updated_at)   | datetime        | |
+|{movie_id, profile_id}   | integer        |index: true, unique: true |
+-------------------------------------------------------------
+
+
+### Likes Table
 | Columns   |   Data Type   |   Notes                               |
 |:---------:|:-------------:|:--------------------------------------|
 |id         | bigInt        |primary key                            |

@@ -5,6 +5,7 @@
 |:---------:|:-------------:|:--------------------------------------|
 |id         | bigInt        |primary key                            |
 |username   | string        |null: false, index: true, unique: true |
+|email   | string        |null: false, index: true, unique: true |
 |password_digest   | string  |null: false, index: true         |
 |session_token   | string        |null: false, index: true |
 |timestamps (created_at/updated_at)   | datetime        | |

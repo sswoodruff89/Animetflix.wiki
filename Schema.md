@@ -45,7 +45,8 @@
 
 *genre_id references movies
 
-### Profile Table
+
+### Profile Table **Bonus
 | Columns   |   Data Type   |   Notes                               |
 |:---------:|:-------------:|:--------------------------------------|
 |id         | bigInt        |primary key                            |
@@ -55,18 +56,20 @@
 -------------------------------------------------------------
 *user_id references user
 
+
 ### Watchlist Table
 | Columns   |   Data Type   |   Notes                               |
 |:---------:|:-------------:|:--------------------------------------|
 |id         | bigInt        |primary key                            |
-|profile_id   | integer        |null: false, index: true |
+|user_id   | integer        |null: false, index: true |
+|profile_id (**Bonus)   | integer        |null: false, index: true |
 |movie_id  | integer        |null: false, index: true |
 |timestamps (created_at/updated_at)   | datetime        | |
 |{movie_id, profile_id}   | integer        |index: true, unique: true |
 -------------------------------------------------------------
 
 
-### Likes Table
+### Likes Table **Bonus
 | Columns   |   Data Type   |   Notes                               |
 |:---------:|:-------------:|:--------------------------------------|
 |id         | bigInt        |primary key                            |

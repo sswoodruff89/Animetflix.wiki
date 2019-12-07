@@ -29,7 +29,8 @@ Main Components defined in App:
 * /browse/movies/movieId/play
   * MoviePlayback
 * /search/{search_query}
-  * MovieListItem
+  * MovieLists
+      * MovieListItem
 * /search/{search_query}/movieId
     * MovieItemDetails
       * MovieClipPlayback

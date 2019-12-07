@@ -48,11 +48,6 @@
                 id: 2,
                 username: "hellodeary48",
                 profileIds: [3, 7]
-            },
-            7: {
-                id: 2,
-                username: "grilledcheezy77",
-                profileIds: [14]
             }
         },
         profiles: {
@@ -72,8 +67,8 @@
         loading: true / false
     },
     session: {
-        currentUserId: 13,
-        currentProfileId: 18
+        currentUserId: 2,
+        currentProfileId: 11
     },
     errors: {
         videoLoad: ["Video failed to load"],

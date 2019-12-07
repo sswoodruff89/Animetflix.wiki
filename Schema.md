@@ -4,9 +4,8 @@
 | Columns   |   Data Type   |   Notes                               |
 |:---------:|:-------------:|:--------------------------------------|
 |id         | bigInt        |primary key                            |
-|username   | string        |null: false, index: true, unique: true |
 |email   | string        |null: false, index: true, unique: true |
-|password_digest   | string  |null: false, index: true         |
+|password_digest   | string  |null: false        |
 |session_token   | string        |null: false, index: true |
 |timestamps (created_at/updated_at)   | datetime        | |
 -------------------------------------------------------------
@@ -16,10 +15,10 @@
 |:---------:|:-------------:|:--------------------------------------|
 |id         | bigInt        |primary key                            |
 |title   | string        |null: false, index: true |
-|year   | date  |null: false, index: true         |
+|year   | integer  |null: false, index: true         |
 |description   | string        |null: false |
-|img_url   | string  |null: false         |
-|video_url   | string  |null: false         |
+|**img_url   | string  |null: false         |
+|**video_url   | string  |null: false         |
 |rating   | string        |null: false |
 |runtime   | integer        |null: false |
 |timestamps (created_at/updated_at)   | datetime        | |

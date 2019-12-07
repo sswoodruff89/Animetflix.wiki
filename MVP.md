@@ -6,7 +6,7 @@ Flicks_per_Second (working-title) is a streaming app where you can get your favo
 
 ### 2. User account creation and login process (12/9 - 12/11) 2 days
 * Create user sign-up through "30 day free trial" promo
-* Three-step process: pick a plan, create username and password, payment method _(skip this)_
+* Direct to form to create account with username, email, and password
 * Should not see homepage again unless signed out
 * Have a demo shortcut account to test site out
 
@@ -27,11 +27,14 @@ Flicks_per_Second (working-title) is a streaming app where you can get your favo
 * Display possible titles or genres in side window as typing (with click events)
 
 ### 6. Personal WatchList (12/18) 1 day
-* Give user capabilities to add movies to a watch list by clicking a button (boolean column on movie table or maybe add to genre table for more than one customizable list?)
+* Give user capabilities to add movies to a watch list by clicking a button
+* Will create a record on a WatchList Joins table, which will hold a user/profile_id and a movie_id
 * Can remove from list with toggled button
 
-### 7. Create a README file to elaborate how the app works / fine-tune any last details or add bonuses (12/19) 1 day
-* Add profiles for within user's account
+### 7. Create a README file to elaborate how the app works (12/19) 1 day
+
+### Bonus
+* Add profiles for within user's account (will hold a user_id)
 * Add the ability to put comments, likes, or ratings on movies
 
 

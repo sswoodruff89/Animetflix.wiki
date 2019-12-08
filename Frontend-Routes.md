@@ -4,6 +4,9 @@ Components Tree:
 * Root
    * App
        * NavBar
+          * NavMovieLinks (Home, Movies, TV Shows, Recently Added, My List)
+          * NavProfileLinks (Search Bar - hidden, expand on icon click; Profile Icon)
+            * Profile Menu (render on hover)
        * (main components)
        * Footer
 --------------------
